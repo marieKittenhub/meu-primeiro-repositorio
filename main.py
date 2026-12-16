@@ -1,1 +1,1 @@
-print("I'm am pibble, Wash my belly... YAAAAY >.< :D uwu :)")
+print("I am pibble, Wash my belly... YAAAAY >.< :D uwu :) O.O")
